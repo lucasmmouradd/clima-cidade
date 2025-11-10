@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clima em Tempo Real</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌤️ Clima em Tempo Real</h1>
+            <p class="subtitle">Descubra o clima de qualquer cidade do mundo</p>
+        </header>
+
+        <div class="search-container">
+            <input 
+                type="text" 
+                id="cityInput" 
+                placeholder="Digite o nome da cidade..." 
+                autocomplete="off"
+            >
+            <button id="searchBtn">Buscar</button>
+        </div>
+
+        <div id="errorMessage" class="error-message"></div>
+
+        <div id="weatherCard" class="weather-card hidden">
+            <div class="weather-header">
+                <h2 id="cityName"></h2>
+                <p id="country"></p>
+            </div>
+
+            <div class="weather-main">
+                <div class="temperature-section">
+                    <img id="weatherIcon" src="" alt="Ícone do clima">
+                    <div class="temp-info">
+                        <span id="temperature" class="temperature"></span>
+                        <span id="description" class="description"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="weather-details">
+                <div class="detail-item">
+                    <span class="detail-label">Sensação Térmica</span>
+                    <span id="feelsLike" class="detail-value"></span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Umidade</span>
+                    <span id="humidity" class="detail-value"></span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Velocidade do Vento</span>
+                    <span id="windSpeed" class="detail-value"></span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Pressão</span>
+                    <span id="pressure" class="detail-value"></span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Visibilidade</span>
+                    <span id="visibility" class="detail-value"></span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Nascer do Sol</span>
+                    <span id="sunrise" class="detail-value"></span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Pôr do Sol</span>
+                    <span id="sunset" class="detail-value"></span>
+                </div>
+            </div>
+        </div>
+
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Buscando informações do clima...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
